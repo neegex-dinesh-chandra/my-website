@@ -9,7 +9,9 @@ export default function Navbar() {
         <a href="/contact">Contact</a>
         <Link href="/blog/">Blog</Link>
         <Link href="/blog/dinesh/">Blog Inner</Link>
-         <Link href="/counter/">Counter</Link>
+        <Link href="/counter/">Counter</Link>
+        <Link href="/register/">Registration</Link>
+        <Link href="/login/">Login</Link>
       </div>
     </nav>
   );
